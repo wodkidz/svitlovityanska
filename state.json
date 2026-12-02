@@ -4,7 +4,8 @@
   "group": "GPV2.1",
   "sched": {
     "2026-12-01": "NNYYYYYYYYYYNNNNNNNNNNYYYYYYYYYNNNNNNNNNNNYYYYYY",
-    "2026-12-02": "YYYYYNNNNNNNNNYYYYYYYYYYYNNNNNNNNNNNNNNNYYYYYYYN"
+    "2026-12-02": "YYYYYNNNNNNNNNYYYYYYYYYYYNNNNNNNNNNNNNNNYYYYYYYN",
+    "2026-12-03": "NNNNNNNYYYYYYYYYYYYYNNNNNNNNNNYYYYYYYYYYYNNNNNNN"
   },
   "week": "2026-W49",
   "summaryFor": "2026-12-01",
@@ -124,8 +125,8 @@
   ],
   "pin": {
     "id": 6,
-    "body": "📍 <b>Вітянська, 1А</b> · група 2.1\n🟢 Зараз за графіком: світло є\n🗓 Наступне вимкнення: <b>23:30 - 24:00 (~0.5 години)</b>\n✅ ДТЕК по будинку: відключень немає",
-    "at": 1796240430893
+    "body": "📍 <b>Вітянська, 1А</b> · група 2.1\n🟢 Зараз за графіком: світло є\n🗓 Наступне вимкнення: <b>23:30 - 03:30 (~4 години)</b>\n✅ ДТЕК по будинку: відключень немає",
+    "at": 1796242225309
   },
   "warned": [
     1796171400000,

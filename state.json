@@ -4,7 +4,7 @@
   "group": "GPV2.1",
   "sched": {
     "2026-12-07": "NNNNYYYYYYYYYYYYYYYYNNNNNNNNNNNNYYYYYYNNNNNNNNNN",
-    "2026-12-08": "NNYYYYYYYYYYYNNNNNNNNNNNYYYYYYYYNNNNNNNNNNNNYYYY"
+    "2026-12-08": "NNYYYYYYYYYYYNNNNNNNNNNNYYYYYYYYNNNNNNNNNNYYYYYY"
   },
   "week": "2026-W50",
   "summaryFor": "2026-12-07",
@@ -124,8 +124,8 @@
   ],
   "pin": {
     "id": 6,
-    "body": "📍 <b>Вітянська, 1А</b> · група 2.1\n🔴 Зараз за графіком: відключення до <b>22:00</b>\n🗓 Наступних відключень у графіку немає\n🔴 ДТЕК: відключення за графіком до 22:00",
-    "at": 1796756120630
+    "body": "📍 <b>Вітянська, 1А</b> · група 2.1\n🟢 Зараз за графіком: світло є\n🗓 Наступних відключень у графіку немає\n🔴 ДТЕК: відключення за графіком до 22:00",
+    "at": 1796756719745
   },
   "warned": [
     1796702400000,

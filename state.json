@@ -7,16 +7,8 @@
     "2026-12-18": "YYYYYYYYYYYYYYYNNNNNNNNNNNNNNYYYYYYNNNNNNNNNNYYY"
   },
   "week": "2026-W51",
-  "summaryFor": "2026-12-16",
+  "summaryFor": "2026-12-17",
   "hist": [
-    {
-      "date": "2026-12-03",
-      "sched": true,
-      "offMin": 810,
-      "offN": 3,
-      "n": 0,
-      "min": 0
-    },
     {
       "date": "2026-12-04",
       "sched": true,
@@ -120,6 +112,14 @@
       "offN": 2,
       "n": 3,
       "min": 802
+    },
+    {
+      "date": "2026-12-17",
+      "sched": true,
+      "offMin": 780,
+      "offN": 3,
+      "n": 1,
+      "min": 64
     }
   ],
   "pin": {
@@ -129,7 +129,8 @@
   },
   "warned": [
     1797494400000,
-    1797530400000
+    1797530400000,
+    1797571800000
   ],
   "notice": null,
   "stats": {

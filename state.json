@@ -6,16 +6,8 @@
     "2026-12-29": "NNNNNNYYYYYYNNNNNNNNNNNNNNNNNNNYYNNNNNNNNNNNNNNN"
   },
   "week": "2026-W53",
-  "summaryFor": "2026-12-28",
+  "summaryFor": "2026-12-29",
   "hist": [
-    {
-      "date": "2026-12-15",
-      "sched": true,
-      "offMin": 720,
-      "offN": 3,
-      "n": 2,
-      "min": 667
-    },
     {
       "date": "2026-12-16",
       "sched": true,
@@ -119,6 +111,14 @@
       "offN": 3,
       "n": 3,
       "min": 1147
+    },
+    {
+      "date": "2026-12-29",
+      "sched": true,
+      "offMin": 1200,
+      "offN": 3,
+      "n": 2,
+      "min": 573
     }
   ],
   "pin": {

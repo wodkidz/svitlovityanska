@@ -3,7 +3,8 @@
   "addrOk": true,
   "group": "GPV2.1",
   "sched": {
-    "2026-12-29": "NNNNNNYYYYYYNNNNNNNNNNNNNNNNNNNYYNNNNNNNNNNNNNNN"
+    "2026-12-29": "NNNNNNYYYYYYNNNNNNNNNNNNNNNNNNNYYNNNNNNNNNNNNNNN",
+    "2026-12-30": "YYYYYYNNNNNNNNNNNNNNNNNNNYYNNNNNNNNNNNNNNNNNNYYY"
   },
   "week": "2026-W53",
   "summaryFor": "2026-12-29",
@@ -123,8 +124,8 @@
   ],
   "pin": {
     "id": 6,
-    "body": "📍 <b>Вітянська, 1А</b> · група 2.1\n🗓 Графік зараз недоступний\n🔴 ДТЕК: відключення за графіком до 00:00 (останні дані)",
-    "at": 1798613724872
+    "body": "📍 <b>Вітянська, 1А</b> · група 2.1\n🔴 Зараз за графіком: відключення до <b>12:30</b>\n🗓 Наступне вимкнення: <b>13:30 - 22:30 (~9 годин)</b>\n🔴 ДТЕК: відключення за графіком до 00:00 (останні дані)",
+    "at": 1798614319105
   },
   "warned": [
     1798554600000
